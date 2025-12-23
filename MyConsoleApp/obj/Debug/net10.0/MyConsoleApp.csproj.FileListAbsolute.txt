@@ -1,0 +1,14 @@
+E:\code\dotnet\MyConsoleApp\bin\Debug\net10.0\MyConsoleApp.exe
+E:\code\dotnet\MyConsoleApp\bin\Debug\net10.0\MyConsoleApp.deps.json
+E:\code\dotnet\MyConsoleApp\bin\Debug\net10.0\MyConsoleApp.runtimeconfig.json
+E:\code\dotnet\MyConsoleApp\bin\Debug\net10.0\MyConsoleApp.dll
+E:\code\dotnet\MyConsoleApp\bin\Debug\net10.0\MyConsoleApp.pdb
+E:\code\dotnet\MyConsoleApp\obj\Debug\net10.0\MyConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\code\dotnet\MyConsoleApp\obj\Debug\net10.0\MyConsoleApp.AssemblyInfoInputs.cache
+E:\code\dotnet\MyConsoleApp\obj\Debug\net10.0\MyConsoleApp.AssemblyInfo.cs
+E:\code\dotnet\MyConsoleApp\obj\Debug\net10.0\MyConsoleApp.csproj.CoreCompileInputs.cache
+E:\code\dotnet\MyConsoleApp\obj\Debug\net10.0\MyConsoleApp.dll
+E:\code\dotnet\MyConsoleApp\obj\Debug\net10.0\refint\MyConsoleApp.dll
+E:\code\dotnet\MyConsoleApp\obj\Debug\net10.0\MyConsoleApp.pdb
+E:\code\dotnet\MyConsoleApp\obj\Debug\net10.0\MyConsoleApp.genruntimeconfig.cache
+E:\code\dotnet\MyConsoleApp\obj\Debug\net10.0\ref\MyConsoleApp.dll
